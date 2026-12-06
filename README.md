@@ -10,8 +10,6 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=ClayGGWP&style=for-the-badge&color=58A6FF)](https://github.com/ClayGGWP)
 [![Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=58A6FF&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FClayGGWP)](https://github.com/ClayGGWP?tab=repositories)
 
-
-
 </div>
 
 ---
@@ -20,9 +18,9 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ClayGGWP&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ClayGGWP&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 </div>
 
@@ -35,7 +33,6 @@
 - Learning React, Node.js and GitHub APIs
 
 ---
-
 
 ## 🛠️ Tech Stack
 
@@ -59,7 +56,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-ClayGGWP-181717?style=for-the-badge&logo=github)](https://github.com/ClayGGWP)
 
---
+---
 
 <!--
 **ClayGGWP/ClayGGWP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
